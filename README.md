@@ -31,3 +31,5 @@ The page uses sample photo placeholders. Replace these with photographs you have
 
 
 The opening invitation cover is included: visitors tap **OPEN INVITATION** to reveal the wedding website.
+
+Wedding invitation website for Dolly & Chinmay.
